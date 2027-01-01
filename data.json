@@ -1,205 +1,96 @@
 {
   "bankroll": 33.4,
   "goal": 740,
-  "checked_at": "2027-01-01T13:05:00-05:00",
+  "checked_at": "2027-01-01",
   "deals": [
     {
       "category": "quest",
-      "item": "Meta Quest 2 64GB headset only — no controllers",
-      "buy_price": 39.99,
-      "all_in_cost": 39.99,
-      "resale_estimate": 30,
-      "net_profit": -9.99,
-      "marketplace": "eBay",
-      "location": "Fresno, CA",
+      "item": "Meta Quest 2 headset with controllers — listing says $45 for everything",
+      "buy_price": 45,
+      "all_in_cost": 45,
+      "resale_estimate": 85,
+      "net_profit": 40,
+      "marketplace": "OfferUp",
+      "location": "Winter Springs, FL",
       "status": "needs-check",
-      "url": "https://www.ebay.com/itm/227667306655",
-      "why": "Free shipping. Explicitly missing face cushion, charger, power cord, controllers and strap. Historical sold headset-only comps vary widely; not a viable flip at this price.",
+      "url": "https://offerup.com/item/detail/e86e8483-a055-333b-9d8e-e0ffc9e8dfda",
+      "why": "Very low asking price. Potential margin is conditional on the headset and both controllers actually being included and fully working; description only says '$45 for everything'.",
       "red_flags": [
-        "Major accessories missing",
-        "Not a complete usable bundle",
-        "Does not meet bankroll/profit rules"
+        "Included items are not described",
+        "No testing or condition details"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 128GB headset only — tested, no controllers",
-      "buy_price": 45.57,
-      "all_in_cost": 45.57,
-      "resale_estimate": 35,
-      "net_profit": -10.57,
-      "marketplace": "eBay",
-      "location": "United States",
+      "item": "Meta Quest 2 128GB with both controllers — working",
+      "buy_price": 87,
+      "all_in_cost": 99.55,
+      "resale_estimate": 90,
+      "net_profit": -9.55,
+      "marketplace": "eBay sold comp",
+      "location": "Chula Vista, CA",
       "status": "watch",
-      "url": "https://www.ebay.com/itm/306661065333",
-      "why": "Tested headset-only, free shipping. Sold headset-only comps include $24.99–$49.99, so this asking price leaves no reliable margin.",
+      "url": "https://www.ebay.com/itm/117440428976",
+      "why": "Sold comparison, not a buy listing: Quest 2 128GB with controllers sold for $87 plus $12.55 shipping. Used as a current reference point for evaluating local Quest 2 offers.",
       "red_flags": [
-        "No controllers",
-        "Headset-only resale value uncertain"
+        "Sold comp only; not available to buy",
+        "Shipping pushes sold total to $99.55"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 headset only 64GB — tested, strap included",
-      "buy_price": 34.3,
-      "all_in_cost": 51.7,
-      "resale_estimate": 35,
-      "net_profit": -16.7,
-      "marketplace": "eBay",
-      "location": "San Clemente, CA",
+      "item": "Meta Quest 2 headset only — no controllers pictured",
+      "buy_price": 100,
+      "all_in_cost": 100,
+      "resale_estimate": 55,
+      "net_profit": -45,
+      "marketplace": "OfferUp",
+      "location": "Aventura, FL",
       "status": "watch",
-      "url": "https://www.ebay.com/itm/116866476113",
-      "why": "Shipping is $17.40; seller says headset only, tested and charges. Sold headset-only comps are generally too low to cover this all-in cost.",
+      "url": "https://offerup.com/item/detail/9f65be09-3eac-3d9e-ba01-c96439c540e8",
+      "why": "Description explicitly says headset only and no controllers pictured. Not attractive at this asking price.",
       "red_flags": [
-        "No controllers",
-        "No returns",
-        "High shipping cost"
+        "Controllers not included",
+        "Condition and functionality need confirmation"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 with both controllers and carrying case",
+      "item": "Meta Quest 2 with both controllers, case and spacer — tested",
       "buy_price": 120,
       "all_in_cost": 120,
-      "resale_estimate": 110,
-      "net_profit": -10,
+      "resale_estimate": 100,
+      "net_profit": -20,
       "marketplace": "OfferUp",
       "location": "Orlando, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/14990d84-2808-3309-9091-cd0773b71e7d",
-      "why": "Local listing says tested and working and includes both controllers, case and spacer. Price is too high against headset-only sold comps plus controller value; confirm storage capacity.",
+      "why": "Seller says tested and working and lists both controllers, carrying case and glasses spacer. Asking price is above the $87 sold 128GB/controller comp before shipping.",
       "red_flags": [
-        "Storage capacity stated as alternatives rather than confirmed"
+        "Storage capacity shown as alternatives, not confirmed"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
-      "category": "quest",
-      "item": "Meta Quest 2 with BOBOVR battery strap and controllers",
-      "buy_price": 150,
-      "all_in_cost": 150,
-      "resale_estimate": 135,
-      "net_profit": -15,
-      "marketplace": "OfferUp",
-      "location": "Orlando, FL",
-      "status": "needs-check",
-      "url": "https://offerup.com/item/detail/51e1c224-e12c-33af-a078-cf330f80e21d",
-      "why": "Bundle includes controllers, charger and extra battery pack, but left controller tracking-ring protector is cracked and grips are damaged.",
-      "red_flags": [
-        "Cracked left controller tracking ring protector",
-        "Controller grips described as broken but usable",
-        "Confirm battery pack and controller functionality"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "quest",
-      "item": "Meta Quest 2 headset — storage size unconfirmed",
-      "buy_price": 119,
-      "all_in_cost": 119,
-      "resale_estimate": 100,
-      "net_profit": -19,
-      "marketplace": "OfferUp",
-      "location": "Orlando, FL",
-      "status": "needs-check",
-      "url": "https://offerup.com/item/detail/91d146b0-428e-3312-9a85-eebed5623f1f",
-      "why": "Local pawn listing gives model KW49CM but says storage may be 64/128/256GB and must be confirmed. Price is not a deal.",
-      "red_flags": [
-        "Storage capacity not confirmed",
-        "Seller description uses generic copy"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "switch-lite",
-      "item": "Nintendo Switch Lite — pink with microSD, no charger",
-      "buy_price": 70,
-      "all_in_cost": 74.2,
-      "resale_estimate": 80,
-      "net_profit": 5.8,
-      "marketplace": "Vinted",
-      "location": "United States",
-      "status": "watch",
-      "url": "https://www.vinted.com/items/10356768017-nintendo-switch-lite",
-      "why": "Vinted displayed $74.20 including its buyer fee and shipping from $0. Sold comp found at $81 plus $7.93 shipping. Margin is too small and shipping still needs checkout confirmation.",
-      "red_flags": [
-        "No charger",
-        "Shipping shown from $0; final shipping not confirmed",
-        "Very small potential margin"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "switch-lite",
-      "item": "Nintendo Switch Lite turquoise with case/protector/game — screen scratches",
-      "buy_price": 95,
-      "all_in_cost": 100.45,
-      "resale_estimate": 85,
-      "net_profit": -15.45,
-      "marketplace": "Vinted",
-      "location": "United States",
-      "status": "needs-check",
-      "url": "https://www.vinted.com/items/10145052224-nintendo-switch-lite-w-case",
-      "why": "Vinted displayed $100.45 including buyer fee and free shipping. Seller discloses three screen scratches. Sold Switch Lite comp at $81 plus shipping; not a deal.",
-      "red_flags": [
-        "Three screen scratches",
-        "All-in cost exceeds observed sold comp"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "switch-lite",
-      "item": "Nintendo Switch Lite — working, console listing",
-      "buy_price": 109,
-      "all_in_cost": 109,
-      "resale_estimate": 85,
-      "net_profit": -24,
-      "marketplace": "OfferUp",
-      "location": "Orlando, FL",
-      "status": "watch",
-      "url": "https://offerup.com/item/detail/d11d2371-703d-3043-9ad0-9755b58193ad",
-      "why": "Seller says works perfectly; no charger/accessory details. Asking price too high relative to sold Switch Lite comp of $81 plus shipping.",
-      "red_flags": [
-        "Accessories not specified"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "switch-lite",
-      "item": "Nintendo Switch Lite — console, details sparse",
-      "buy_price": 105,
-      "all_in_cost": 105,
-      "resale_estimate": 85,
+      "category": "switch",
+      "item": "Nintendo Switch complete bundle — dock, charger, Joy-Cons and case",
+      "buy_price": 180,
+      "all_in_cost": 180,
+      "resale_estimate": 160,
       "net_profit": -20,
-      "marketplace": "OfferUp",
-      "location": "Orlando, FL",
-      "status": "needs-check",
-      "url": "https://offerup.com/item/detail/864cfcb0-a4a8-3cfc-b588-e6c13d7348ca",
-      "why": "Seller calls it perfect condition but gives few details. Asking price is above observed sold comp.",
-      "red_flags": [
-        "No accessories or testing details"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "switch-lite",
-      "item": "Nintendo Switch Lite with charging cable and 256GB card",
-      "buy_price": 120,
-      "all_in_cost": 120,
-      "resale_estimate": 90,
-      "net_profit": -30,
-      "marketplace": "OfferUp",
-      "location": "Orlando, FL",
+      "marketplace": "Craigslist",
+      "location": "Orlando, FL 32824",
       "status": "watch",
-      "url": "https://offerup.com/item/detail/73c57057-acaa-3da3-8529-53bccd417bb7",
-      "why": "Includes cable and 256GB storage card per description. Price is too high against observed sold comp.",
+      "url": "https://www.craigslist.org/view/d/orlando-nintendo-switch-console-bundle/tfxL3WLn4v2cajFYcS2nFL",
+      "why": "Complete standard bundle as described, but asking price leaves no clear resale margin after fees or selling costs.",
       "red_flags": [
-        "Confirm touchscreen, buttons, charging and game-card slot"
+        "Local cash pickup only",
+        "No independent functionality test details"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "switch",
@@ -212,30 +103,84 @@
       "location": "Orlando, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/33dd4fe2-0463-3082-8d9d-4919291d7caa",
-      "why": "Description explicitly says console only, no dock or accessories visible. Asking price too high for incomplete bundle.",
+      "why": "Description says console only, with no dock or accessories visible. Asking price is too high for an incomplete bundle.",
       "red_flags": [
-        "No dock or accessories visible",
+        "No dock or accessories",
         "Confirm both Joy-Cons pair and charge"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "switch-lite",
+      "item": "Nintendo Switch Lite — working, accessories unspecified",
+      "buy_price": 109,
+      "all_in_cost": 109,
+      "resale_estimate": 85,
+      "net_profit": -24,
+      "marketplace": "OfferUp",
+      "location": "Orlando, FL",
+      "status": "watch",
+      "url": "https://offerup.com/item/detail/d11d2371-703d-3043-9ad0-9755b58193ad",
+      "why": "Seller says it works perfectly. Sold Switch Lite references include $81–$90 before some shipping; this ask leaves no reliable margin.",
+      "red_flags": [
+        "No charger/accessory details",
+        "No specific testing details"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "switch-lite",
+      "item": "Nintendo Switch Lite turquoise — screen scratches, case included",
+      "buy_price": 119.99,
+      "all_in_cost": 119.99,
+      "resale_estimate": 70,
+      "net_profit": -49.99,
+      "marketplace": "OfferUp",
+      "location": "Kissimmee, FL",
+      "status": "watch",
+      "url": "https://offerup.com/item/detail/c0c0e761-1d75-3472-9ada-915628b573ac",
+      "why": "Pawn listing includes a matching case but notes visible screen scratches. Sold Switch Lite references around $81–$90 make this too expensive.",
+      "red_flags": [
+        "Screen scratches",
+        "Confirm touchscreen and controls"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "switch-lite",
+      "item": "Nintendo Switch Lite coral — charger and box included",
+      "buy_price": 125,
+      "all_in_cost": 125,
+      "resale_estimate": 90,
+      "net_profit": -35,
+      "marketplace": "OfferUp",
+      "location": "Longwood, FL",
+      "status": "watch",
+      "url": "https://offerup.com/item/detail/fb121aaf-0d46-3aed-959a-b495c1da1021",
+      "why": "Seller says lightly used and includes charger and instructions. Asking price is above recent sold Switch Lite references.",
+      "red_flags": [
+        "Only one seller review",
+        "Confirm screen, sticks and charging"
+      ],
+      "checked_at": "2027-01-01"
     },
     {
       "category": "ds-lite",
-      "item": "Nintendo DS Lite white with game — tested, no charger, flaws disclosed",
-      "buy_price": 39.99,
-      "all_in_cost": 49.98,
+      "item": "Nintendo DS Lite black — visible scratches, console only",
+      "buy_price": 75,
+      "all_in_cost": 75,
       "resale_estimate": 55,
-      "net_profit": 5.02,
-      "marketplace": "eBay",
-      "location": "Tampa, FL",
-      "status": "needs-check",
-      "url": "https://www.ebay.com/itm/188187727603",
-      "why": "$39.99 plus $9.99 shipping. Listing says tested/working but no charger and flaws are disclosed. Sold DS Lite comps around $51–$60 before shipping; no reliable profit.",
+      "net_profit": -20,
+      "marketplace": "OfferUp",
+      "location": "Old Town, FL",
+      "status": "watch",
+      "url": "https://offerup.com/item/detail/71942b8c-ad5f-3154-8ce7-fb69ad291b62",
+      "why": "Listing notes visible scratches. Recent sold DS Lite examples ranged roughly $47–$70 before shipping, so this is not a safe-margin buy.",
       "red_flags": [
-        "No charger",
-        "Flaws disclosed; inspect description and photos carefully"
+        "Visible shell scratches",
+        "Accessories and charger not specified"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "ds-lite",
@@ -248,11 +193,12 @@
       "location": "Orlando, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/d425fa83-f219-3142-a8a0-e025f16aafbc",
-      "why": "Seller says works with no problems but no charger. Asking $90 is above sold DS Lite comps around $51–$60.",
+      "why": "Seller says it works but explicitly excludes the charger. Recent sold DS Lite examples around $47–$70 make this asking price too high.",
       "red_flags": [
-        "No charger"
+        "No charger",
+        "No photos/details confirming screen and hinge condition"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     },
     {
       "category": "ds-lite",
@@ -265,35 +211,17 @@
       "location": "Orlando, FL",
       "status": "needs-check",
       "url": "https://offerup.com/item/detail/b4d69d58-9ddd-31d3-8f78-547646f83d09",
-      "why": "Seller discloses hinge and volume issues. Repair outcome and cost unknown; held for review, not treated as a flip.",
+      "why": "Seller discloses hinge and volume issues. Repair outcome and cost are unknown, so it is not treated as a viable flip.",
       "red_flags": [
         "Hinge problem",
         "Volume problem",
         "Repair cost and function unknown"
       ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
-    },
-    {
-      "category": "3ds-2ds",
-      "item": "Nintendo 2DS XL purple — both screens reported working",
-      "buy_price": 250,
-      "all_in_cost": 250,
-      "resale_estimate": 180,
-      "net_profit": -70,
-      "marketplace": "OfferUp",
-      "location": "Kissimmee, FL",
-      "status": "watch",
-      "url": "https://offerup.com/item/detail/03be6d44-16ea-3f63-bca0-2436fe56d143",
-      "why": "Seller reports both screens work and minor shell wear. Asking price is too high for a resale flip.",
-      "red_flags": [
-        "Only one seller review",
-        "Confirm stylus, charger, buttons and hinge"
-      ],
-      "checked_at": "2027-01-01T13:05:00-05:00"
+      "checked_at": "2027-01-01"
     }
   ],
   "last_scan": {
-    "checked_at": "2027-01-01T13:05:00-05:00",
+    "checked_at": "2027-01-01",
     "marketplaces": [
       "Vinted",
       "eBay",
@@ -302,8 +230,8 @@
       "OfferUp",
       "Craigslist",
       "Pawn America",
-      "Pawn shop public inventory"
+      "Public pawn shop inventory"
     ],
-    "note": "Public listings searched where accessible. Facebook Marketplace public pages/sign-in blocked; Mercari and some local pawn inventory yielded no verified individual listing URLs in this pass. Only exact individual listing pages included."
+    "note": "Fresh read-only sweep. Exact individual listing URLs only. OfferUp and Craigslist produced current individual pages; eBay sold listings were used as comparables, not buy candidates. Facebook Marketplace pages/sign-in were inaccessible; no qualifying Vinted, Mercari, Pawn America or public pawn-inventory candidate with a verifiable current individual URL was found in this pass. No verified deal meets the profit threshold. One $45 Quest 2 lead is held for clarification."
   }
 }
