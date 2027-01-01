@@ -133,20 +133,115 @@
         "No photos/details confirming screen and hinge condition"
       ],
       "checked_at": "2027-01-01"
+    },
+    {
+      "category": "3ds-2ds",
+      "item": "Nintendo 2DS — described as fully operational with original stylus",
+      "buy_price": 60,
+      "all_in_cost": 60,
+      "resale_estimate": 95,
+      "net_profit": 35,
+      "marketplace": "OfferUp",
+      "location": "Oviedo, FL",
+      "status": "needs-check",
+      "url": "https://offerup.com/item/detail/4aa366b7-5109-35fb-8ce3-3e7665afad58",
+      "why": "Potential lead at $60. PriceCharting shows recent completed 2DS sales around $80–$110 and a loose value near $100, but this listing's individual page could not be opened, exact model/color is unknown, and the charger is not mentioned. Estimated spread is before selling fees and other costs.",
+      "red_flags": [
+        "Individual listing page inaccessible during this scan",
+        "Charger not mentioned",
+        "Confirm both screens, buttons, cartridge slot, stylus and battery/charging function"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "switch",
+      "item": "Nintendo Switch — standard model with Joy-Con included",
+      "buy_price": 80,
+      "all_in_cost": 80,
+      "resale_estimate": 100,
+      "net_profit": 20,
+      "marketplace": "OfferUp",
+      "location": "Kissimmee, FL",
+      "status": "needs-check",
+      "url": "https://offerup.com/item/detail/c0b26c5a-d515-321c-91cd-6092aa791ccf",
+      "why": "Search result describes a working used Switch with Joy-Con and normal back scuffs, asking $80. Individual page was inaccessible and dock/charger contents are not stated; conservative resale estimate leaves only a small gross spread, below the project's deal threshold.",
+      "red_flags": [
+        "Individual listing page inaccessible during this scan",
+        "Dock and charger not confirmed",
+        "Seller mentions normal scuffs; confirm screen and Joy-Con functionality"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "quest",
+      "item": "Meta Quest 2 headset with carrying case — controllers not listed",
+      "buy_price": 99,
+      "all_in_cost": 99,
+      "resale_estimate": 40,
+      "net_profit": -59,
+      "marketplace": "OfferUp",
+      "location": "Altamonte Springs, FL",
+      "status": "watch",
+      "url": "https://offerup.com/item/detail/c138dd30-e959-3cf6-ba74-86678480614f",
+      "why": "Individual page describes a Quest 2 headset and carrying case in good condition, but does not list controllers. Recent completed headset-only Quest 2 sales found in the $25–$50 range, so the asking price is too high for the stated contents.",
+      "red_flags": [
+        "Controllers not listed",
+        "No storage capacity or functional test details",
+        "Posted 17 days ago; availability needs confirmation"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "games-accessories",
+      "item": "Nintendo Switch Bundle — description says three Nintendo games; console inclusion unclear",
+      "buy_price": 70,
+      "all_in_cost": 70,
+      "resale_estimate": 0,
+      "net_profit": -70,
+      "marketplace": "OfferUp",
+      "location": "Orlando, FL",
+      "status": "needs-check",
+      "url": "https://offerup.com/item/detail/9caeb58b-9635-39be-a6c4-c1cceffbbdca",
+      "why": "The individual page asks $70, but its description only says three Nintendo games are included and does not confirm that a console is part of the bundle. Not valued as a console deal; game titles and actual contents are unknown.",
+      "red_flags": [
+        "Console inclusion not confirmed",
+        "Game titles/quantities and condition not specified",
+        "Listing condition marked New despite sparse description"
+      ],
+      "checked_at": "2027-01-01"
+    },
+    {
+      "category": "switch",
+      "item": "Nintendo Switch with 64GB memory card and Joy-Con — SOLD",
+      "buy_price": 80,
+      "all_in_cost": 80,
+      "resale_estimate": 110,
+      "net_profit": 30,
+      "marketplace": "OfferUp",
+      "location": "Davenport, FL",
+      "status": "sold",
+      "url": "https://offerup.com/item/detail/964bf759-ec54-3912-881e-c08eb35b2052",
+      "why": "Individual page confirmed the $80 asking price and description: used Switch, 64GB memory card, left Joy-Con paint damage, otherwise reported working. Page is now marked SOLD, so this is excluded from current opportunities.",
+      "red_flags": [
+        "Marked SOLD; no longer a current candidate",
+        "Seller's functionality statement was not independently tested"
+      ],
+      "checked_at": "2027-01-01"
     }
   ],
   "last_scan": {
     "checked_at": "2027-01-01",
     "marketplaces": [
+      "OfferUp",
+      "eBay sold/completed comps",
+      "PriceCharting sold-price history",
       "Vinted",
-      "eBay",
       "Mercari",
       "Facebook Marketplace",
-      "OfferUp",
       "Craigslist",
       "Pawn America",
-      "Public pawn shop inventory"
+      "public pawn shop inventory"
     ],
-    "note": "Fresh read-only sweep. Seven current/recent OfferUp individual listing URLs were checked and the sold Quest 2 bundle listing and sold coral Switch Lite listing were excluded. eBay completed-sale examples were used only as comparables, not buy candidates. Facebook Marketplace pages/sign-in were inaccessible; no verifiable current individual candidates surfaced on Vinted, Mercari, Pawn America or public pawn inventory. Craigslist listing page was inaccessible in this pass. No verified listing meets the project's profit threshold. Best lead is the $55 Quest 2, but included contents and working condition need confirmation; its estimated $30 spread is before selling fees/other costs."
+    "note": "Fresh broad read-only scan. Searched multiple OfferUp category pages and alternate terms across Orlando/Central Florida, including wider-radius pages and individual listing pages. Added a $60 Oviedo 2DS lead (page inaccessible; needs-check), an $80 Kissimmee Switch lead (page inaccessible; needs-check), a $99 Altamonte Quest 2 headset/case listing (controllers not listed; poor margin), and a $70 Orlando Nintendo bundle (console inclusion unclear). A Davenport $80 Switch with 64GB card was directly inspected but is now marked SOLD and excluded from current opportunities. A $60 Orlando Quest 2 and a $60 Switch Joy-Con listing were also opened and found SOLD, so excluded. eBay/PriceCharting completed sales used as comps, not buy candidates. No verified listing currently meets the project's profit threshold. Search engines surfaced many pages/results, but not hundreds or thousands of individually inspectable listings; do not represent this scan as exhaustive. Other marketplace access/indexing remains limited, especially Facebook Marketplace sign-in and direct Vinted/Mercari/pawn inventory discovery."
   }
 }
