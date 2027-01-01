@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Vinted Flip Scout</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#0b1120;color:#e5e7eb}
+    *{box-sizing:border-box}body{margin:0}header{padding:34px 6vw 26px;background:linear-gradient(135deg,#172554,#111827)}
+    h1{margin:0 0 8px;font-size:clamp(2rem,5vw,3.2rem)}p{color:#aab6ca;line-height:1.55}
+    main{max-width:1150px;margin:0 auto;padding:26px 6vw 60px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin:0 0 24px}
+    .card,.notice{background:#151f32;border:1px solid #26344b;border-radius:14px;padding:17px}.k{font-size:.8rem;color:#9caec8}.v{font-size:1.45rem;font-weight:700;margin-top:7px}
+    .notice{margin:16px 0 22px;border-left:4px solid #eab308}.notice strong{color:#fde68a}
+    .toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:24px 0 12px}
+    input,select{background:#111a2b;color:#e5e7eb;border:1px solid #34445e;border-radius:9px;padding:10px}
+    .tablewrap{overflow-x:auto;border:1px solid #26344b;border-radius:12px}table{width:100%;border-collapse:collapse;min-width:780px}
+    th,td{text-align:left;padding:13px 14px;border-bottom:1px solid #26344b;vertical-align:top}th{font-size:.8rem;color:#9caec8;background:#111a2b}
+    td{font-size:.92rem}a{color:#93c5fd} .muted{color:#9caec8}.empty{text-align:center;padding:32px;color:#aab6ca}
+    .pill{display:inline-block;border-radius:999px;padding:4px 8px;background:#273449;font-size:.75rem}
+    footer{margin-top:22px;color:#8492a9;font-size:.8rem}
+  </style>
+</head>
+<body>
+<header><h1>Vinted Flip Scout</h1><p>Read-only deal tracker for Quest, Nintendo Switch, DS Lite and 3DS finds.</p></header>
+<main>
+  <section class="stats">
+    <div class="card"><div class="k">Available bankroll</div><div class="v" id="bankroll">$33.40</div></div>
+    <div class="card"><div class="k">PC savings target</div><div class="v" id="goal">$740.00</div></div>
+    <div class="card"><div class="k">Remaining to target</div><div class="v" id="remaining">$706.60</div></div>
+    <div class="card"><div class="k">Last workflow check</div><div class="v" id="checked" style="font-size:1rem">Not run yet</div></div>
+  </section>
+  <div class="notice"><strong>Listing feed not connected.</strong> Scheduled GitHub Actions currently updates the check timestamp only. It does not search marketplaces or verify live listings. Deals will appear here only after a trusted data feed is connected or verified results are added.</div>
+  <div class="toolbar"><div><h2 style="margin:0">Deal candidates</h2><p style="margin:5px 0 0">Sorted by estimated net profit when data is available.</p></div><input id="search" placeholder="Filter items…" aria-label="Filter items"></div>
+  <div class="tablewrap"><table><thead><tr><th>Item</th><th>Buy / all-in</th><th>Resale estimate</th><th>Est. net profit</th><th>Marketplace / location</th><th>Listing</th><th>Notes</th></tr></thead><tbody id="rows"><tr><td colspan="7" class="empty">No verified deal candidates have been added yet.</td></tr></tbody></table></div>
+  <footer>Read-only tracker. No automatic purchases, cart actions, seller messages, or login collection. Always verify condition, completeness, fees, and listing status before making decisions.</footer>
+</main>
+<script>
+(async()=>{
+  const fmt=n=>Number(n||0).toLocaleString("en-US",{style:"currency",currency:"USD"});
+  let data={bankroll:33.40,goal:740,checked_at:null,deals:[]};
+  try{const r=await fetch("./data.json",{cache:"no-store"});if(r.ok)data={...data,...await r.json()}}catch(e){}
+  document.getElementById("bankroll").textContent=fmt(data.bankroll);
+  document.getElementById("goal").textContent=fmt(data.goal);
+  document.getElementById("remaining").textContent=fmt(Math.max(0,data.goal-data.bankroll));
+  document.getElementById("checked").textContent=data.checked_at?new Date(data.checked_at).toLocaleString():"Not run yet";
+  const body=document.getElementById("rows"),search=document.getElementById("search");
+  function render(){
+    const q=search.value.toLowerCase();
+    const deals=(data.deals||[]).filter(d=>JSON.stringify(d).toLowerCase().includes(q)).slice().sort((a,b)=>(b.net_profit||0)-(a.net_profit||0));
+    body.innerHTML="";
+    if(!deals.length){body.innerHTML='<tr><td colspan="7" class="empty">No verified deal candidates have been added yet.</td></tr>';return}
+    for(const d of deals){
+      const tr=document.createElement("tr");
+      const cells=[d.item||"Unspecified",fmt(d.all_in_cost??d.buy_price),fmt(d.resale_estimate),fmt(d.net_profit),[d.marketplace,d.location].filter(Boolean).join(" · ")||"Not specified",null,d.notes||"Check details"];
+      cells.forEach((v,i)=>{const td=document.createElement("td");if(i===5){if(d.url&&/^https:\/\//.test(d.url)){const a=document.createElement("a");a.href=d.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Open exact listing";td.append(a)}else td.textContent="Unverified link"}else td.textContent=v;tr.append(td)});
+      body.append(tr);
+    }
+  }
+  search.addEventListener("input",render);render();
+})();
+</script>
+</body>
+</html>
