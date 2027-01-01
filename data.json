@@ -1,6 +1,27 @@
 {
   "bankroll": 33.4,
   "goal": 740,
-  "checked_at": null,
-  "deals": []
+  "checked_at": "2027-01-01T12:36:00-05:00",
+  "deals": [
+    {
+      "category": "quest",
+      "item": "Meta Quest 2 64GB headset only — no controllers",
+      "buy_price": 29,
+      "all_in_cost": 42.5,
+      "resale_estimate": 30,
+      "net_profit": -12.5,
+      "marketplace": "eBay",
+      "location": "Tampa, Florida",
+      "status": "needs-check",
+      "url": "https://www.ebay.com/itm/287823996324",
+      "why": "Listed as tested and working, but it is headset-only and shipping raises the known total to $42.50 before tax. Historical headset-only resale comps are around $25–$35, so this does not meet the project's deal threshold; held for review because key components are missing.",
+      "red_flags": [
+        "No controllers included",
+        "Shipping is $13.50",
+        "Total exceeds the $33.40 bankroll before tax",
+        "Resale estimate is based on headset-only comps; final condition still needs buyer-side verification"
+      ],
+      "checked_at": "2027-01-01T12:36:00-05:00"
+    }
+  ]
 }
