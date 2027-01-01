@@ -1,0 +1,36 @@
+name: Scheduled dashboard refresh
+
+on:
+  schedule:
+    # UTC schedule: approximately morning, afternoon, and evening Eastern.
+    - cron: "0 13,20,0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-status:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update last-check timestamp
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          path = Path("data.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          data["checked_at"] = datetime.now(timezone.utc).isoformat()
+          path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+          PY
+
+      - name: Commit updated status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "Update scheduled check timestamp" && git push)
