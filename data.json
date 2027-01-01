@@ -23,24 +23,6 @@
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 128GB with both controllers — working",
-      "buy_price": 87,
-      "all_in_cost": 99.55,
-      "resale_estimate": 90,
-      "net_profit": -9.55,
-      "marketplace": "eBay sold comp",
-      "location": "Chula Vista, CA",
-      "status": "watch",
-      "url": "https://www.ebay.com/itm/117440428976",
-      "why": "Sold comparison, not a buy listing: Quest 2 128GB with controllers sold for $87 plus $12.55 shipping. Used as a current reference point for evaluating local Quest 2 offers.",
-      "red_flags": [
-        "Sold comp only; not available to buy",
-        "Shipping pushes sold total to $99.55"
-      ],
-      "checked_at": "2027-01-01"
-    },
-    {
-      "category": "quest",
       "item": "Meta Quest 2 headset only — no controllers pictured",
       "buy_price": 100,
       "all_in_cost": 100,
@@ -232,6 +214,6 @@
       "Pawn America",
       "Public pawn shop inventory"
     ],
-    "note": "Fresh read-only sweep. Exact individual listing URLs only. OfferUp and Craigslist produced current individual pages; eBay sold listings were used as comparables, not buy candidates. Facebook Marketplace pages/sign-in were inaccessible; no qualifying Vinted, Mercari, Pawn America or public pawn-inventory candidate with a verifiable current individual URL was found in this pass. No verified deal meets the profit threshold. One $45 Quest 2 lead is held for clarification."
+    "note": "Fresh read-only sweep. Exact individual listing URLs only. OfferUp and Craigslist produced current individual pages; eBay sold listings were used as comparables, not buy candidates. Facebook Marketplace pages/sign-in were inaccessible; no qualifying Vinted, Mercari, Pawn America or public pawn-inventory candidate with a verifiable current individual URL was found in this pass. No verified deal meets the profit threshold. One $45 Quest 2 lead is held for clarification. The eBay sold comparison is summarized in the report and is not stored as a buy listing."
   }
 }
