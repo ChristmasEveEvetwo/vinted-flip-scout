@@ -1,11 +1,11 @@
 {
   "bankroll": 33.4,
   "goal": 740,
-  "checked_at": "2027-01-01",
+  "checked_at": "2027-01-02T01:08:36.213683+00:00",
   "deals": [
     {
       "category": "quest",
-      "item": "Meta Quest 2 — listing title says headset with controllers; description says “$55 for everything”",
+      "item": "Meta Quest 2 \u2014 listing title says headset with controllers; description says \u201c$55 for everything\u201d",
       "buy_price": 55,
       "all_in_cost": 55,
       "resale_estimate": 85,
@@ -14,7 +14,7 @@
       "location": "Winter Springs, FL",
       "status": "needs-check",
       "url": "https://offerup.com/item/detail/e86e8483-a055-333b-9d8e-e0ffc9e8dfda",
-      "why": "Best current lead. Title indicates controllers, but description is only “55 for everything”; $85 is a cautious estimate based on recent sold Quest 2 bundles. The $30 spread is before any selling fees or other costs, so it is not a confirmed deal.",
+      "why": "Best current lead. Title indicates controllers, but description is only \u201c55 for everything\u201d; $85 is a cautious estimate based on recent sold Quest 2 bundles. The $30 spread is before any selling fees or other costs, so it is not a confirmed deal.",
       "red_flags": [
         "Description does not itemize included contents",
         "No testing, storage capacity, lens or controller condition details",
@@ -24,7 +24,7 @@
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 headset — controllers not mentioned",
+      "item": "Meta Quest 2 headset \u2014 controllers not mentioned",
       "buy_price": 119,
       "all_in_cost": 119,
       "resale_estimate": 55,
@@ -33,7 +33,7 @@
       "location": "Orlando / Altamonte Springs, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/25e5a18e-b817-3581-9d4b-77f6adb69f3d",
-      "why": "Seller says headset works and is in good condition, but the description does not list controllers. Recent sold Quest 2 bundles with controllers were roughly $72–$120 before shipping; this price is too high for an incomplete/unclear bundle.",
+      "why": "Seller says headset works and is in good condition, but the description does not list controllers. Recent sold Quest 2 bundles with controllers were roughly $72\u2013$120 before shipping; this price is too high for an incomplete/unclear bundle.",
       "red_flags": [
         "Controllers not listed",
         "Local pickup only; seller asks buyers to confirm availability",
@@ -43,7 +43,7 @@
     },
     {
       "category": "switch",
-      "item": "Nintendo Switch — standard model, no dock",
+      "item": "Nintendo Switch \u2014 standard model, no dock",
       "buy_price": 129,
       "all_in_cost": 129,
       "resale_estimate": 110,
@@ -52,7 +52,7 @@
       "location": "Altamonte Springs, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/a9db999d-786d-3ef5-b858-d4be4dede651",
-      "why": "Seller states standard Switch units are $129 and none include a dock. Recent sold references for console/Joy-Con-only units were around $85–$110, so there is no safe margin at this ask.",
+      "why": "Seller states standard Switch units are $129 and none include a dock. Recent sold references for console/Joy-Con-only units were around $85\u2013$110, so there is no safe margin at this ask.",
       "red_flags": [
         "No dock",
         "Specific included Joy-Cons/accessories and functionality need confirmation",
@@ -62,7 +62,7 @@
     },
     {
       "category": "switch-lite",
-      "item": "Nintendo Switch Lite — working, accessories unspecified",
+      "item": "Nintendo Switch Lite \u2014 working, accessories unspecified",
       "buy_price": 109,
       "all_in_cost": 109,
       "resale_estimate": 90,
@@ -71,7 +71,7 @@
       "location": "Orlando, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/d11d2371-703d-3043-9ad0-9755b58193ad",
-      "why": "Seller says it works perfectly, but gives no accessory or testing details. Recent sold Switch Lite examples were around $68–$90, so this ask leaves no reliable margin.",
+      "why": "Seller says it works perfectly, but gives no accessory or testing details. Recent sold Switch Lite examples were around $68\u2013$90, so this ask leaves no reliable margin.",
       "red_flags": [
         "No charger/accessory details",
         "No specific testing details",
@@ -99,7 +99,7 @@
     },
     {
       "category": "switch-lite",
-      "item": "Nintendo Switch Lite turquoise — screen scratches, case included",
+      "item": "Nintendo Switch Lite turquoise \u2014 screen scratches, case included",
       "buy_price": 119.99,
       "all_in_cost": 119.99,
       "resale_estimate": 70,
@@ -108,7 +108,7 @@
       "location": "Kissimmee, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/c0c0e761-1d75-3472-9ada-915628b573ac",
-      "why": "Pawn listing notes visible screen scratches and includes a matching case. Recent sold Switch Lite references around $68–$90 make this too expensive.",
+      "why": "Pawn listing notes visible screen scratches and includes a matching case. Recent sold Switch Lite references around $68\u2013$90 make this too expensive.",
       "red_flags": [
         "Visible screen scratches",
         "Confirm touchscreen and controls",
@@ -118,7 +118,7 @@
     },
     {
       "category": "ds-lite",
-      "item": "Nintendo DS Lite — good condition, works, no charger",
+      "item": "Nintendo DS Lite \u2014 good condition, works, no charger",
       "buy_price": 90,
       "all_in_cost": 90,
       "resale_estimate": 60,
@@ -127,7 +127,7 @@
       "location": "Orlando, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/d425fa83-f219-3142-a8a0-e025f16aafbc",
-      "why": "Seller says it works but explicitly excludes the charger. Recent sold DS Lite examples were around $47–$60 for typical used units, with higher outliers for tested bundles/accessories.",
+      "why": "Seller says it works but explicitly excludes the charger. Recent sold DS Lite examples were around $47\u2013$60 for typical used units, with higher outliers for tested bundles/accessories.",
       "red_flags": [
         "No charger",
         "No photos/details confirming screen and hinge condition"
@@ -136,7 +136,7 @@
     },
     {
       "category": "3ds-2ds",
-      "item": "Nintendo 2DS — described as fully operational with original stylus",
+      "item": "Nintendo 2DS \u2014 described as fully operational with original stylus",
       "buy_price": 60,
       "all_in_cost": 60,
       "resale_estimate": 95,
@@ -145,7 +145,7 @@
       "location": "Oviedo, FL",
       "status": "needs-check",
       "url": "https://offerup.com/item/detail/4aa366b7-5109-35fb-8ce3-3e7665afad58",
-      "why": "Potential lead at $60. PriceCharting shows recent completed 2DS sales around $80–$110 and a loose value near $100, but this listing's individual page could not be opened, exact model/color is unknown, and the charger is not mentioned. Estimated spread is before selling fees and other costs.",
+      "why": "Potential lead at $60. PriceCharting shows recent completed 2DS sales around $80\u2013$110 and a loose value near $100, but this listing's individual page could not be opened, exact model/color is unknown, and the charger is not mentioned. Estimated spread is before selling fees and other costs.",
       "red_flags": [
         "Individual listing page inaccessible during this scan",
         "Charger not mentioned",
@@ -155,7 +155,7 @@
     },
     {
       "category": "switch",
-      "item": "Nintendo Switch — standard model with Joy-Con included",
+      "item": "Nintendo Switch \u2014 standard model with Joy-Con included",
       "buy_price": 80,
       "all_in_cost": 80,
       "resale_estimate": 100,
@@ -174,7 +174,7 @@
     },
     {
       "category": "quest",
-      "item": "Meta Quest 2 headset with carrying case — controllers not listed",
+      "item": "Meta Quest 2 headset with carrying case \u2014 controllers not listed",
       "buy_price": 99,
       "all_in_cost": 99,
       "resale_estimate": 40,
@@ -183,7 +183,7 @@
       "location": "Altamonte Springs, FL",
       "status": "watch",
       "url": "https://offerup.com/item/detail/c138dd30-e959-3cf6-ba74-86678480614f",
-      "why": "Individual page describes a Quest 2 headset and carrying case in good condition, but does not list controllers. Recent completed headset-only Quest 2 sales found in the $25–$50 range, so the asking price is too high for the stated contents.",
+      "why": "Individual page describes a Quest 2 headset and carrying case in good condition, but does not list controllers. Recent completed headset-only Quest 2 sales found in the $25\u2013$50 range, so the asking price is too high for the stated contents.",
       "red_flags": [
         "Controllers not listed",
         "No storage capacity or functional test details",
@@ -193,7 +193,7 @@
     },
     {
       "category": "games-accessories",
-      "item": "Nintendo Switch Bundle — description says three Nintendo games; console inclusion unclear",
+      "item": "Nintendo Switch Bundle \u2014 description says three Nintendo games; console inclusion unclear",
       "buy_price": 70,
       "all_in_cost": 70,
       "resale_estimate": 0,
@@ -212,7 +212,7 @@
     },
     {
       "category": "switch",
-      "item": "Nintendo Switch with 64GB memory card and Joy-Con — SOLD",
+      "item": "Nintendo Switch with 64GB memory card and Joy-Con \u2014 SOLD",
       "buy_price": 80,
       "all_in_cost": 80,
       "resale_estimate": 110,
